@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/best-soccer-game-20261207-1600.svg)
+![rank](https://make.fun/badge/best-soccer-game-20261207-1600/levialavender/best-soccer-game/rank.svg)
+![reward](https://make.fun/badge/best-soccer-game-20261207-1600/levialavender/best-soccer-game/reward.svg)
+
+[Make the best soccer game on make.fun](https://make.fun/bounty/best-soccer-game-20261207-1600)
+
 # Floodlight Five
 
 **Floodlight Five** is an original 5v5 arcade night-stadium soccer game built in pure ES modules and HTML5 2D Canvas with procedural Web Audio sound and zero network dependencies.
